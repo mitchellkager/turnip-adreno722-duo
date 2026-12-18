@@ -69,6 +69,10 @@ Built on upstream Mesa 27.0.0-devel pinned to commit 74920caaa0be, using Android
 3. Open your emulator of choice (Eden, Cemu, Azahar).
 4. Navigate to GPU Driver Manager and install the .adpkg.zip package.
 
+For **DroidDeck** (the in-app guest environment) the same Android zip is imported through the in-app
+"Import an AdrenoTools zip" picker — build, install and verification steps in
+[docs/droiddeck.md](docs/droiddeck.md).
+
 ---
 
 ## Recommended Device Configuration
