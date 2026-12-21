@@ -1,3 +1,7 @@
+> **Deprecated (2026-12-21).** This fork (sherft2607 line, v7.1) is superseded by
+> [mitchellkager/turnip-adreno722-duo-chen](https://github.com/mitchellkager/turnip-adreno722-duo-chen),
+> which tracks chendo24's v15.2.1 line for the Duo. Kept for reference; no further updates.
+
 # Turnip Vulkan Driver for Retroid Pocket Duo (Adreno 722)
 
 Custom, hardware-verified Mesa Freedreno (Turnip) Vulkan driver engineered specifically for the Retroid Pocket Duo (Qualcomm Adreno 722 GPU).
